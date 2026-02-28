@@ -1,4 +1,6 @@
+# ========================
 # Logs
+# ========================
 logs
 *.log
 npm-debug.log*
@@ -7,12 +9,35 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# ========================
+# Dependencies
+# ========================
+node_modules/
+backend/node_modules/
+frontend/node_modules/
 
-# Editor directories and files
+# ========================
+# Environment Files
+# ========================
+.env
+frontend/.env
+backend/.env
+
+# ========================
+# Build Folders
+# ========================
+dist/
+dist-ssr/
+build/
+
+# ========================
+# Uploads
+# ========================
+backend/upload/
+
+# ========================
+# Editor files
+# ========================
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -22,3 +47,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# ========================
+# OS files
+# ========================
+Thumbs.db
